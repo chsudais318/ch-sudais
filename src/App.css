@@ -1,0 +1,68 @@
+.product img{
+  width: 200px;
+  height: 200px;
+}
+.product h4{
+  font-size: 16px;
+}
+
+.product p{
+  font-size: 12px;
+}
+
+Link{
+  color: black;
+}
+.search-bar {
+ 
+  
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  
+}
+
+
+
+/* Customize background color */
+.navbar {
+  background-color: #2c3e50 !important;
+}
+
+/* Brand text styling */
+.navbar-brand {
+  color: #ecf0f1 !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Nav link styling */
+.nav-link {
+  color: #ecf0f1 !important;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+/* Active link or hover */
+.nav-link.active,
+.nav-link:hover {
+  color: #f39c12 !important;
+}
+
+/* Center nav items */
+.navbar-nav {
+  text-align: center;
+}
+
+/* Toggle icon (optional customization) */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,..."); /* You can replace with a custom icon if desired */
+}
+
+/* Responsive spacing */
+@media (max-width: 991px) {
+  .navbar-nav {
+    margin-top: 10px;
+  }
+}
